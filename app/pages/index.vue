@@ -1,17 +1,26 @@
 <template>
-    <div class="flex flex-col bg-white h-screen w-screen">
-        <nav class="flex gap-2 justify-between items-center px-10 py-2">
-            <ui-findpay-logo/>
-            <ul class="flex items-center justify-between gap-10">
-                <li class="text-slate-500 text-2xl font-semibold cursor-pointer">Customers</li>
-                <li class="text-slate-500 text-2xl font-semibold cursor-pointer">Products</li>
-                <li class="text-slate-500 text-2xl font-semibold cursor-pointer">Pricing</li>
-                <li class="text-slate-500 text-2xl font-semibold cursor-pointer">Learn</li>
-            </ul>
-            <div class="flex items-center gap-4">
-                <ui-custom-button title="Login" class="bg-transparent border-2 border-gray-300 text-slate-800 hover:bg-gray-100"/>
-                <ui-custom-button title="Signup" class="bg-cyan-600 hover:bg-cyan-700 text-white"/>
+    <div class="flex flex-col bg-[#EFF3F6] h-screen w-screen">
+        <ui-navbar />
+        <section class="px-10 py-2 flex">
+            <div class="flex-1 p-20 px-40 space-y-20">
+                <div class="text-8xl text-slate-700">
+                    <h1 class="font-bold">Get paid early</h1>
+                    <h1>save automatically</h1>
+                    <h1>all your pay.</h1>
+                </div>
+                <div class="text-3xl text-slate-700">
+                    <p>Supports small businesses with simple invoicing,</p>
+                    <br>
+                    <p>powerfull integrations, and cash flow management tools.</p>
+                </div>
+                <div>
+                    <div class="border-2 border-gray-300 h-[100px] w-[70%] rounded-4xl flex justify-between items-center p-2">
+                        Your business
+                        <u-button class="bg-cyan-600 hover:bg-cyan-700 text-white p-6 px-8 rounded-3xl text-2xl">Get started</u-button>
+                    </div>
+                </div>
             </div>
-        </nav>
+            <div class="flex-1"></div>
+        </section>
     </div>
 </template>

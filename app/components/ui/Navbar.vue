@@ -1,7 +1,16 @@
 <template>
-  <div>
-    <div></div>
-    <div></div>
-    <div></div>
-  </div>
+  <nav class="flex gap-2 justify-between items-center px-10 py-2">
+    <ui-findpay-logo />
+    <ul class="flex items-center gap-10 basis-2/4">
+      <li class="text-slate-600 text-2xl font-semibold cursor-pointer">Customers</li>
+      <li class="text-slate-600 text-2xl font-semibold cursor-pointer">Products</li>
+      <li class="text-slate-600 text-2xl font-semibold cursor-pointer">Pricing</li>
+      <li class="text-slate-600 text-2xl font-semibold cursor-pointer">Learn</li>
+    </ul>
+    <div class="flex items-center justify-center gap-4 basis-1/4">
+      <ui-custom-button title="Login"
+        class="bg-transparent border-2 border-gray-300 text-slate-800 hover:bg-gray-100" />
+      <ui-custom-button title="Signup" class="bg-cyan-600 hover:bg-cyan-700 text-white" />
+    </div>
+  </nav>
 </template>
