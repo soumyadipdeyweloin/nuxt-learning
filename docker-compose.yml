@@ -1,0 +1,13 @@
+services:
+  practice-app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: practice-app
+    restart: always
+    ports:
+      - '7224:3000'
+    volumes:
+      - .:/app
+      - /app/node_modules
+    command: yarn dev
