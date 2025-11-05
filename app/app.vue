@@ -7,7 +7,3 @@
     <nuxt-page />
   </nuxt-layout>
 </template>
-
-<style scoped>
-
-</style>
