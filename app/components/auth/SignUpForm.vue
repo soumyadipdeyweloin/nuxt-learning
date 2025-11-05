@@ -1,14 +1,21 @@
-<script setup>
+<script setup lang="ts">
 const emits = defineEmits(['signUp'])
 
-const formData = ref({
+type form = {
+    firstName: String;
+    lastName: String;
+    email:String;
+    password: String;
+}
+
+const formData = ref<form>({
     firstName: "",
     lastName: "",
     email: "",
     password: ""
 });
 
-const handleFormSubmit = () => {
+const handleFormSubmit = (): void => {
     console.log('SUBMIT');
 
     if ([formData.value.firstName, formData.value.lastName, formData.value.email, formData.value.password].some((i) => i === "")) {

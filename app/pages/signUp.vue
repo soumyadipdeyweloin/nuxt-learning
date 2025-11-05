@@ -1,4 +1,4 @@
-<script setup>
+<script setup lang="ts">
 const emits = defineEmits(['signUp'])
 
 const formData = ref({
